@@ -1,0 +1,58 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Production build
+dist/
+build/
+out/
+public/build/
+
+# Tailwind / build caches
+.cache/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+.output/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# SASS / CSS caches
+.sass-cache
+.cache-loader
+
+# Misc
+*.bak
+*.tmp
+*.temp
+
+# Optional: editor or OS specific
+*.swp
+*.lock-wscript
+
+# Ignore local secret files that sometimes get added by devs
+local.env
+secrets.env
