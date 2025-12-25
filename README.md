@@ -1,0 +1,2 @@
+# tailwind-landing-page
+A responsive landing page inspired by PW Skills, built using HTML and Tailwind CSS. Includes navbar, hero banners, stats section, products showcase, and footer with mobile-first design.
