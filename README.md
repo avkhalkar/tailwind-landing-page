@@ -14,7 +14,7 @@ Prerequisites
 
 Clone the repo:
 ```bash
-git clone https://github.com/avkhalkar/Project-P
+git clone https://github.com/avkhalkar/PWSkills-static-clone-using-TailwindCSS.git
 cd PWSkills-static-clone-using-TailwindCSS
 ```
 
