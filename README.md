@@ -14,8 +14,8 @@ Prerequisites
 
 Clone the repo:
 ```bash
-git clone https://github.com/avkhalkar/tailwind-landing-page.git
-cd tailwind-landing-page
+git clone https://github.com/avkhalkar/Project-P
+cd PWSkills-static-clone-using-TailwindCSS
 ```
 
 Install dependencies:
