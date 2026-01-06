@@ -50,18 +50,19 @@ npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 ```
 
 ## Recommended project structure
-(Your repo may vary; adapt as necessary.)
+
 ```
 src/
   index.html
-  assets/
-    images/
-  styles/
     input.css    # Tailwind entry
-tailwind.config.js
-postcss.config.js
-package.json
 dist/            # (generated) production assets
+  style.css      # Generated output css
+Icons/  # logos and images
+
+tailwind.config.js
+postcss.config.mjs
+package.json
+package-lock.json
 ```
 
 ## Customization
@@ -74,17 +75,6 @@ dist/            # (generated) production assets
 
 3. Content & Layout
    - Modify `src/index.html` (or your main template) to update sections: hero, features, testimonials, CTA, footer.
-
-## Deployment
-
-Deploy the `dist/` folder (or the output of your build) to any static host:
-
-- GitHub Pages
-  - Use GitHub Actions or push the `dist` branch / `gh-pages` branch.
-- Vercel
-  - Link the repo; set the build command to `npm run build` and the output directory to `dist` (or as configured).
-- Netlify
-  - Link the repo, set the build command and publish directory accordingly.
 
 ## Accessibility & Performance tips
 - Use semantic HTML elements (header, main, footer, nav, section).
