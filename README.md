@@ -1,4 +1,4 @@
-# tailwind-landing-page
+# PWSkills-static-clone-using-TailwindCSS
 
 A minimal, responsive landing page template built with Tailwind CSS. Use this repo as a starting point for marketing pages, product landing pages, or simple promo sites. It's intentionally small and easy to customize.
 
