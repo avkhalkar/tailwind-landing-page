@@ -33,6 +33,14 @@ If the project uses Tailwind CLI directly, a common local build/watch command is
 npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
 ```
 
+Or, run the build command to generate the compiled CSS before starting the project:
+
+```bash
+npm run build:css
+```
+
+This updates output.css. After the build completes, open index.html using Live Server to run the application. 
+
 ## Recommended project structure
 
 ```
@@ -55,8 +63,8 @@ package.json
 1. Tailwind configuration
    - Open `tailwind.config.js` to customize colors, fonts, breakpoints, and plugins.
 
-2. Styles
-   - Edit `src/styles/input.css` (or your project's CSS entry) to change utilities, add components, or include custom @layer rules.
+2. outputs
+   - Edit `src/outputs/input.css` (or your project's CSS entry) to change utilities, add components, or include custom @layer rules.
 
 3. Content & Layout
    - Modify `src/index.html` (or your main template) to update sections: hero, features, testimonials, CTA, footer.
