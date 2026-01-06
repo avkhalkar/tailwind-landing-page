@@ -6,8 +6,6 @@ A minimal, responsive landing page template built with Tailwind CSS. Use this re
 - Mobile-first responsive layout
 - Built with Tailwind CSS (utility-first, easy to customize)
 - Minimal, semantic HTML structure
-- Ready for static-hosting (GitHub Pages, Netlify, Vercel, etc.)
-
 ## Quick start
 
 Prerequisites
@@ -28,25 +26,11 @@ npm install
 # pnpm install
 ```
 
-Run the development server
-(Depending on your setup this might use Vite, webpack, or a Tailwind CLI watch. Check `package.json` for exact scripts.)
-```bash
-npm run dev
-```
 
-Build for production:
-```bash
-npm run build
-```
-
-Preview production build (if available):
-```bash
-npm run preview
-```
 
 If the project uses Tailwind CLI directly, a common local build/watch command is:
 ```bash
-npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
+npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
 ```
 
 ## Recommended project structure
@@ -54,15 +38,16 @@ npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 ```
 src/
   index.html
-    input.css    # Tailwind entry
-dist/            # (generated) production assets
-  style.css      # Generated output css
+  input.css    # Tailwind entry
+  output.css   # Output css file
+
 Icons/  # logos and images
 
 tailwind.config.js
 postcss.config.mjs
 package.json
-package-lock.json
+
+
 ```
 
 ## Customization
@@ -82,10 +67,6 @@ package-lock.json
 - Optimize images (use modern formats: WebP/AVIF) and lazy-load where appropriate.
 - Minimize unused Tailwind utilities when building for production (Tailwind's purge/content setting does this).
 
-## Troubleshooting
-- If styles are missing in production, check `tailwind.config.js` content paths so purge/content includes your HTML/JS files.
-- If the build fails, check Node version and installed dependencies; run `npm ci` to install exact versions from lockfile.
-
 ## Contributing
 Contributions are welcome — open issues or submit pull requests. For larger changes, open an issue first to discuss the approach.
 
@@ -93,4 +74,4 @@ Contributions are welcome — open issues or submit pull requests. For larger ch
 MIT © [avkhalkar](https://github.com/avkhalkar)
 
 ## Notes
-- This README provides generic commands and guidance. Check `package.json`, `tailwind.config.js`, and any bundler configs in the repo to confirm exact script names and file paths, then adapt the commands above.
+- This README provides generic commands and guidance. Check `package.json`, `tailwind.config.js` in case of any issue.
